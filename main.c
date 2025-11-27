@@ -11,13 +11,16 @@ struct student{
 int main(int argc, char *argv[])
 {
     struct student stud = {10, "noonsong", 4.3};
+    struct student *stdPtr;
     
-    stud.ID = 22;
-    strcpy(stud.name, "Noonsong");
-    stud.grade = 2.0;
+    stdPtr = &stud;
+    
+    stdPtr->ID = 22;
+    strcpy(stdPtr->name, "Noonsong");
+    stdPtr->grade = 2.0;
     
     printf("ID: %i, Name: %s, Grade: %lf\n", 
-                stud.ID, stud.name, stud.grade);
+                stdPtr->ID, stdPtr->name, stdPtr->grade);
   
     system("PAUSE");	
     return 0;
